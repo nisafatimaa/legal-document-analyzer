@@ -1,0 +1,48 @@
+{
+  "documentParsing": {
+    "contractIndemnification": {
+      "input": "Indemnification Clause: Party A agrees to indemnify and hold harmless Party B from any claims arising from negligence.",
+      "expected": {
+        "documentType": "contract",
+        "hasIndemnification": true
+      }
+    },
+    "employmentNonCompete": {
+      "input": "Non-Compete Clause: Employee agrees not to work for competitors within 50 miles for 12 months.",
+      "expected": {
+        "documentType": "employment",
+        "hasNonCompete": true
+      }
+    }
+  },
+  "termExtraction": {
+    "contractTerms": {
+      "input": "Indemnification Clause: Party A agrees to indemnify Party B.",
+      "expected": {
+        "category": "contract"
+      }
+    }
+  },
+  "riskAnalysis": {
+    "liabilityRisks": {
+      "input": {
+        "document": "Indemnification Clause: Party A agrees to indemnify Party B from any claims.",
+        "riskType": "liability"
+      },
+      "expected": {
+        "riskType": "liability"
+      }
+    }
+  },
+  "obligationSummarization": {
+    "paymentObligations": {
+      "input": {
+        "document": "Payment Terms: Buyer shall pay Seller within 30 days of invoice.",
+        "obligationType": "payment"
+      },
+      "expected": {
+        "obligationType": "payment"
+      }
+    }
+  }
+}
